@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Revisor gratuito de ofertas de empleo · Transparencia salarial RDL 39/2026</title>
+<meta name="description" content="Pega tu oferta de empleo y comprueba en segundos si cumple el Real Decreto-ley 39/2026: salario, convenio, preguntas prohibidas y títulos neutros. Gratis y sin enviar datos.">
+<meta property="og:title" content="¿Tu oferta de empleo cumple la nueva ley de transparencia salarial?">
+<meta property="og:description" content="Revisor gratuito del RDL 39/2026: salario, convenio, historial retributivo y títulos neutros. Funciona en tu navegador.">
+<meta property="og:type" content="website">
+<style>
+:root{--ink:#1f2a37;--muted:#5b6573;--line:#e3e7ec;--bg:#f7f8fa;--card:#fff;--acc:#0f6e66;--acc-l:#e0f2ef;
+--red:#b42318;--red-l:#fde8e6;--amb:#8a6100;--amb-l:#fff3cd;--grn:#1e7b34;--grn-l:#dcf1e1}
+*{box-sizing:border-box}body{margin:0;font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:var(--acc)}header{background:var(--acc);color:#fff;padding:34px 20px 30px}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}header .wrap{padding:0}
+h1{font-size:clamp(26px,4vw,38px);line-height:1.15;margin:0 0 10px}header p{margin:0;opacity:.95;max-width:720px;font-size:17px}
+.badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.badges span{background:rgba(255,255,255,.16);border-radius:99px;padding:4px 12px;font-size:14px}
+nav{display:flex;gap:6px;margin:22px 0 0;flex-wrap:wrap}nav button{border:1px solid var(--line);background:#fff;color:var(--ink);padding:10px 16px;border-radius:10px;font:inherit;font-weight:600;cursor:pointer}
+nav button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+section.tab{display:none;margin:18px 0 40px}section.tab.on{display:block}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:16px}
+h2{font-size:22px;margin:0 0 6px}h3{font-size:17px;margin:18px 0 8px}.muted{color:var(--muted)}
+textarea{width:100%;min-height:220px;border:1px solid #cfd6de;border-radius:10px;padding:12px;font:15px/1.5 inherit;resize:vertical}
+input,select{border:1px solid #cfd6de;border-radius:8px;padding:9px 10px;font:inherit;width:100%}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:10px 0}
+label{font-size:14px;font-weight:600;display:block;margin-bottom:4px}
+.btn{background:var(--acc);color:#fff;border:0;border-radius:10px;padding:12px 20px;font:inherit;font-weight:700;cursor:pointer}
+.btn.sec{background:#fff;color:var(--acc);border:1px solid var(--acc)}.btn:focus-visible,nav button:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
+.res{margin-top:16px}.item{border-radius:10px;padding:12px 14px;margin:8px 0;border-left:5px solid}
+.item b{display:block}.ko{background:var(--red-l);border-color:var(--red)}.warn{background:var(--amb-l);border-color:var(--amb)}.ok{background:var(--grn-l);border-color:var(--grn)}
+.item small{display:block;color:var(--muted);margin-top:4px}
+.score{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 4px}.score span{border-radius:8px;padding:6px 12px;font-weight:700}
+pre.out{white-space:pre-wrap;background:#0f172a;color:#e2e8f0;border-radius:10px;padding:14px;font:14px/1.5 ui-monospace,Consolas,monospace}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:right}
+th:first-child,td:first-child{text-align:left}th{background:#f1f4f7}td.k{text-align:left}
+.cta{background:var(--ink);color:#fff;border-radius:14px;padding:22px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.cta p{margin:4px 0 0;opacity:.9}.cta a.btn{text-decoration:none;display:inline-block;background:#f59e0b;color:#1f2a37}
+footer{font-size:14px;color:var(--muted);padding:26px 0 40px;border-top:1px solid var(--line)}
+.flag{font-weight:700}.pill{display:inline-block;border-radius:99px;padding:2px 10px;font-size:13px;font-weight:700}
+.pill.r{background:var(--red-l);color:var(--red)}.pill.a{background:var(--amb-l);color:var(--amb)}.pill.g{background:var(--grn-l);color:var(--grn)}
+details{border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:8px 0;background:#fff}summary{cursor:pointer;font-weight:600}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<h1>¿Tu oferta de empleo cumple la nueva ley de transparencia salarial?</h1>
+<p>Desde el 19 de noviembre de 2026 (Real Decreto-ley 39/2026) toda oferta de empleo en España debe llevar el salario y el convenio, sin preguntar el sueldo anterior y con títulos neutros. Pega tu anuncio y compruébalo en segundos.</p>
+<div class="badges"><span>Gratis</span><span>Sin registro</span><span>Tus datos no salen de tu navegador</span><span>Revisado con el BOE el 02/12/2026</span></div>
+</div></header>
+<main class="wrap">
+<nav role="tablist">
+<button class="on" data-t="t1" role="tab" aria-selected="true">1 · Revisar una oferta</button>
+<button data-t="t2" role="tab" aria-selected="false">2 · Calcular la brecha salarial</button>
+<button data-t="t3" role="tab" aria-selected="false">3 · Qué exige la ley</button>
+</nav>
+
+<section class="tab on" id="t1">
+<div class="card">
+<h2>Revisor de ofertas de empleo</h2>
+<p class="muted">Pega el texto completo del anuncio (título, descripción, requisitos y formulario si lo tienes). El análisis se hace en tu ordenador.</p>
+<textarea id="ad" aria-label="Texto de la oferta de empleo" placeholder="Ejemplo: Se busca camarero con experiencia para restaurante en Madrid. Salario a convenir según valía. Envía tu CV indicando tu salario actual..."></textarea>
+<p style="margin:12px 0 0"><button class="btn" id="go">Revisar la oferta</button> <button class="btn sec" id="ex">Probar con un ejemplo</button></p>
+<div class="res" id="res" aria-live="polite"></div>
+</div>
+<div class="card" id="fixcard" hidden>
+<h2>Completa la parte que falta</h2>
+<p class="muted">Rellena estos datos y copia el bloque al final de tu oferta.</p>
+<div class="row">
+<div><label for="sMin">Salario bruto anual desde (€)</label><input id="sMin" inputmode="decimal" placeholder="18.500"></div>
+<div><label for="sMax">Hasta (€, opcional si es una banda)</label><input id="sMax" inputmode="decimal" placeholder="21.000"></div>
+<div><label for="pag">Número de pagas</label><input id="pag" inputmode="numeric" placeholder="14"></div>
+</div>
+<div class="row"><div style="grid-column:1/-1"><label for="conv">Convenio colectivo aplicable</label><input id="conv" placeholder="Convenio colectivo de hostelería de la Comunidad de Madrid"></div></div>
+<pre class="out" id="block"></pre>
+<p><button class="btn sec" id="copy">Copiar el bloque</button> <span id="copied" class="muted"></span></p>
+</div>
+</section>
+
+<section class="tab" id="t2">
+<div class="card">
+<h2>Calculadora rápida de brecha salarial</h2>
+<p class="muted">Copia desde tu Excel cuatro columnas, con o sin encabezados: <b>Sexo</b> (H o M), <b>Grupo o categoría</b>, <b>Retribución anual total</b> (€) y <b>Horas anuales</b> (opcional). Pega aquí y pulsa Calcular. Los datos no se envían a ningún sitio.</p>
+<textarea id="tab" aria-label="Datos de la plantilla" placeholder="M	Administración	21500	1760&#10;H	Administración	23800	1760&#10;M	Almacén	19800	1760"></textarea>
+<div class="row"><div><label for="plant">Personas en plantilla (si es distinto de las filas)</label><input id="plant" inputmode="numeric" placeholder="automático"></div></div>
+<p><button class="btn" id="calc">Calcular</button> <button class="btn sec" id="ex2">Probar con datos de ejemplo</button> <button class="btn sec" id="csv" hidden>Descargar resultados (CSV)</button></p>
+<div class="res" id="res2" aria-live="polite"></div>
+<p class="muted" style="font-size:14px">Brecha % = (media de los hombres − media de las mujeres) / media de los hombres, como define el art. 2 bis.4 del RD 902/2020. Un resultado positivo indica que los hombres cobran más de media. Esta calculadora es orientativa: el registro retributivo oficial exige además el desglose por cada concepto (salario base, cada complemento y cada percepción extrasalarial).</p>
+</div>
+</section>
+
+<section class="tab" id="t3">
+<div class="card">
+<h2>Qué exige el Real Decreto-ley 39/2026</h2>
+<p class="muted">Resumen en lenguaje claro, con el artículo de cada obligación. Texto oficial: <a href="https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24121" rel="noopener" target="_blank">BOE-A-2026-24121</a>.</p>
+<div id="rules"></div>
+</div>
+</section>
+
+<div class="cta">
+<div style="flex:1;min-width:260px"><b style="font-size:19px">¿Quieres hacerlo todo de una vez?</b>
+<p>El <b>Kit Transparencia Salarial 2027</b> en Excel: generador de ofertas con salario y convenio, 174 títulos neutros, 37 preguntas que ya no se pueden hacer (con alternativa), registro retributivo de hasta 300 personas con media y mediana por sexo y por concepto, y plan de acción con fechas.</p></div>
+<a class="btn" href="https://conchamiguel.gumroad.com/l/piegle" rel="noopener" target="_blank">Ver el kit · 24,90 €</a>
+</div>
+
+<footer>
+<p><b>Importante:</b> esta herramienta es informativa y orientativa. No es asesoramiento laboral ni jurídico y no sustituye a tu asesor o gestoría. Detecta patrones habituales en el texto, pero no puede leer el contexto completo de tu oferta.</p>
+<p>Base legal revisada el 02/12/2026 con el texto oficial: Real Decreto-ley 39/2026 (BOE de 18/11/2026, en vigor desde el 19/11/2026; convalidado el 26/11/2026), art. 5 g) de la Ley 3/2023 de Empleo, RD 902/2020 y art. 28 del Estatuto de los Trabajadores.</p>
+<p>Hecho en España por Miguel Ángel Concha con ayuda de herramientas de IA, que declaramos abiertamente. No guarda cookies ni envía datos: todo el cálculo se hace en tu navegador.</p>
+</footer>
+</main>
+<script>
+const D = {"titles": [["camarero", "camarera", "Personal de sala", "Camarero/a"], ["camarero de barra", "camarera de barra", "Personal de barra", "Camarero/a de barra"], ["jefe de sala", "jefa de sala", "Responsable de sala", "Jefe/a de sala"], ["cocinero", "cocinera", "Personal de cocina", "Cocinero/a"], ["jefe de cocina", "jefa de cocina", "Jefatura de cocina", "Jefe/a de cocina"], ["segundo de cocina", "segunda de cocina", "Segunda jefatura de cocina", "Segundo/a de cocina"], ["ayudante de cocina", "ayudanta de cocina", "Personal auxiliar de cocina", "Ayudante de cocina"], ["repostero", "repostera", "Personal de repostería", "Repostero/a"], ["camarero de pisos", "camarera de pisos", "Personal de pisos", "Camarero/a de pisos"], ["gobernante", "gobernanta", "Responsable de pisos", "Gobernante/a"], ["jefe de recepción", "jefa de recepción", "Responsable de recepción", "Jefe/a de recepción"], ["director de hotel", "directora de hotel", "Dirección de hotel", "Director/a de hotel"], ["animador turístico", "animadora turística", "Personal de animación turística", "Animador/a turístico/a"], ["guía turístico", "guía turística", "Guía de turismo", "Guía turístico/a"], ["azafato de congresos", "azafata de congresos", "Personal de atención en eventos", "Azafato/a de congresos"], ["azafato de vuelo", "azafata de vuelo", "Tripulación de cabina de pasajeros", "Azafato/a de vuelo"], ["dependiente", "dependienta", "Personal de tienda", "Dependiente/a"], ["cajero", "cajera", "Personal de caja", "Cajero/a"], ["reponedor", "reponedora", "Personal de reposición", "Reponedor/a"], ["encargado de tienda", "encargada de tienda", "Responsable de tienda", "Encargado/a de tienda"], ["jefe de sección", "jefa de sección", "Responsable de sección", "Jefe/a de sección"], ["vendedor", "vendedora", "Personal de ventas", "Vendedor/a"], ["promotor de ventas", "promotora de ventas", "Personal de promoción de ventas", "Promotor/a de ventas"], ["jefe de ventas", "jefa de ventas", "Responsable de ventas", "Jefe/a de ventas"], ["director comercial", "directora comercial", "Dirección comercial", "Director/a comercial"], ["asesor comercial", "asesora comercial", "Asesoría comercial", "Asesor/a comercial"], ["gestor de cuentas", "gestora de cuentas", "Responsable de cuentas", "Gestor/a de cuentas"], ["teleoperador", "teleoperadora", "Personal de teleoperación", "Teleoperador/a"], ["operador de atención al cliente", "operadora de atención al cliente", "Personal de atención al cliente", "Operador/a de atención al cliente"], ["panadero", "panadera", "Personal de panadería", "Panadero/a"], ["pastelero", "pastelera", "Personal de pastelería", "Pastelero/a"], ["carnicero", "carnicera", "Personal de carnicería", "Carnicero/a"], ["pescadero", "pescadera", "Personal de pescadería", "Pescadero/a"], ["charcutero", "charcutera", "Personal de charcutería", "Charcutero/a"], ["frutero", "frutera", "Personal de frutería", "Frutero/a"], ["mozo de almacén", "moza de almacén", "Personal de almacén", "Mozo/a de almacén"], ["jefe de almacén", "jefa de almacén", "Responsable de almacén", "Jefe/a de almacén"], ["carretillero", "carretillera", "Personal de conducción de carretillas", "Carretillero/a"], ["preparador de pedidos", "preparadora de pedidos", "Personal de preparación de pedidos", "Preparador/a de pedidos"], ["operador logístico", "operadora logística", "Personal de operaciones logísticas", "Operador/a logístico/a"], ["jefe de tráfico", "jefa de tráfico", "Responsable de tráfico", "Jefe/a de tráfico"], ["repartidor", "repartidora", "Personal de reparto", "Repartidor/a"], ["mensajero", "mensajera", "Personal de mensajería", "Mensajero/a"], ["cartero", "cartera", "Personal de reparto postal", "Cartero/a"], ["empaquetador", "empaquetadora", "Personal de empaquetado", "Empaquetador/a"], ["envasador", "envasadora", "Personal de envasado", "Envasador/a"], ["conductor", "conductora", "Personal de conducción", "Conductor/a"], ["camionero", "camionera", "Personal de conducción de camión", "Camionero/a"], ["conductor de autobús", "conductora de autobús", "Personal de conducción de autobús", "Conductor/a de autobús"], ["operario de producción", "operaria de producción", "Personal de producción", "Operario/a de producción"], ["operario de mantenimiento", "operaria de mantenimiento", "Personal de mantenimiento", "Operario/a de mantenimiento"], ["técnico de mantenimiento", "técnica de mantenimiento", "Personal técnico de mantenimiento", "Técnico/a de mantenimiento"], ["jefe de mantenimiento", "jefa de mantenimiento", "Responsable de mantenimiento", "Jefe/a de mantenimiento"], ["operador de máquina", "operadora de máquina", "Personal de operación de maquinaria", "Operador/a de máquina"], ["encargado de turno", "encargada de turno", "Responsable de turno", "Encargado/a de turno"], ["jefe de producción", "jefa de producción", "Responsable de producción", "Jefe/a de producción"], ["jefe de planta", "jefa de planta", "Responsable de planta", "Jefe/a de planta"], ["director de planta", "directora de planta", "Dirección de planta", "Director/a de planta"], ["supervisor", "supervisora", "Responsable de supervisión", "Supervisor/a"], ["inspector de calidad", "inspectora de calidad", "Personal de inspección de calidad", "Inspector/a de calidad"], ["técnico de calidad", "técnica de calidad", "Personal técnico de calidad", "Técnico/a de calidad"], ["jefe de calidad", "jefa de calidad", "Responsable de calidad", "Jefe/a de calidad"], ["soldador", "soldadora", "Personal de soldadura", "Soldador/a"], ["tornero", "tornera", "Profesional de tornería", "Tornero/a"], ["fresador", "fresadora", "Profesional de fresado", "Fresador/a"], ["montador", "montadora", "Personal de montaje", "Montador/a"], ["instalador", "instaladora", "Personal técnico de instalaciones", "Instalador/a"], ["mecánico", "mecánica", "Profesional de mecánica", "Mecánico/a"], ["electromecánico", "electromecánica", "Profesional de electromecánica", "Electromecánico/a"], ["jefe de taller", "jefa de taller", "Responsable de taller", "Jefe/a de taller"], ["técnico de laboratorio", "técnica de laboratorio", "Personal técnico de laboratorio", "Técnico/a de laboratorio"], ["costurero", "costurera", "Personal de confección", "Costurero/a"], ["tapicero", "tapicera", "Profesional de tapicería", "Tapicero/a"], ["albañil", "albañila", "Profesional de albañilería", "Albañil o albañila"], ["peón de obra", "peona de obra", "Personal auxiliar de obra", "Peón o peona de obra"], ["jefe de obra", "jefa de obra", "Responsable de obra", "Jefe/a de obra"], ["encargado de obra", "encargada de obra", "Responsable de ejecución de obra", "Encargado/a de obra"], ["fontanero", "fontanera", "Profesional de fontanería", "Fontanero/a"], ["carpintero", "carpintera", "Profesional de carpintería", "Carpintero/a"], ["pintor", "pintora", "Profesional de pintura", "Pintor/a"], ["cristalero", "cristalera", "Profesional de cristalería", "Cristalero/a"], ["arquitecto", "arquitecta", "Profesional de la arquitectura", "Arquitecto/a"], ["aparejador", "aparejadora", "Profesional de la arquitectura técnica", "Aparejador/a"], ["topógrafo", "topógrafa", "Profesional de topografía", "Topógrafo/a"], ["ingeniero", "ingeniera", "Profesional de ingeniería", "Ingeniero/a"], ["ingeniero de caminos", "ingeniera de caminos", "Profesional de ingeniería civil", "Ingeniero/a de caminos"], ["ingeniero industrial", "ingeniera industrial", "Profesional de ingeniería industrial", "Ingeniero/a industrial"], ["jardinero", "jardinera", "Personal de jardinería", "Jardinero/a"], ["peón agrícola", "peona agrícola", "Personal agrícola", "Peón o peona agrícola"], ["limpiador", "limpiadora", "Personal de limpieza", "Limpiador/a"], ["encargado de limpieza", "encargada de limpieza", "Responsable de limpieza", "Encargado/a de limpieza"], ["barrendero", "barrendera", "Personal de limpieza viaria", "Barrendero/a"], ["portero", "portera", "Personal de portería", "Portero/a"], ["empleado de hogar", "empleada de hogar", "Personal del hogar", "Empleado/a de hogar"], ["niñero", "niñera", "Personal de cuidado infantil", "Niñero/a"], ["lavandero", "lavandera", "Personal de lavandería", "Lavandero/a"], ["peluquero", "peluquera", "Profesional de peluquería", "Peluquero/a"], ["enfermero", "enfermera", "Personal de enfermería", "Enfermero/a"], ["médico", "médica", "Personal médico", "Médico/a"], ["técnico en cuidados auxiliares de enfermería", "técnica en cuidados auxiliares de enfermería", "Personal técnico en cuidados auxiliares de enfermería (TCAE)", "Técnico/a en cuidados auxiliares de enfermería"], ["farmacéutico", "farmacéutica", "Profesional de farmacia", "Farmacéutico/a"], ["técnico de farmacia", "técnica de farmacia", "Personal técnico de farmacia", "Técnico/a de farmacia"], ["odontólogo", "odontóloga", "Profesional de odontología", "Odontólogo/a"], ["psicólogo", "psicóloga", "Profesional de la psicología", "Psicólogo/a"], ["veterinario", "veterinaria", "Profesional de la veterinaria", "Veterinario/a"], ["auxiliar veterinario", "auxiliar veterinaria", "Personal auxiliar de veterinaria", "Auxiliar veterinario/a"], ["cuidador", "cuidadora", "Personal de cuidados", "Cuidador/a"], ["gerocultor", "gerocultora", "Personal gerocultor", "Gerocultor/a"], ["director de residencia", "directora de residencia", "Dirección de residencia", "Director/a de residencia"], ["trabajador social", "trabajadora social", "Profesional del trabajo social", "Trabajador/a social"], ["educador social", "educadora social", "Profesional de la educación social", "Educador/a social"], ["educador infantil", "educadora infantil", "Personal de educación infantil", "Educador/a infantil"], ["maestro", "maestra", "Docente de primaria", "Maestro/a"], ["profesor", "profesora", "Docente", "Profesor/a"], ["profesor de idiomas", "profesora de idiomas", "Docente de idiomas", "Profesor/a de idiomas"], ["director de centro educativo", "directora de centro educativo", "Dirección de centro educativo", "Director/a de centro educativo"], ["formador", "formadora", "Profesional de la formación", "Formador/a"], ["orientador laboral", "orientadora laboral", "Profesional de orientación laboral", "Orientador/a laboral"], ["monitor deportivo", "monitora deportiva", "Personal técnico deportivo", "Monitor/a deportivo/a"], ["entrenador", "entrenadora", "Profesional del entrenamiento deportivo", "Entrenador/a"], ["secretario", "secretaria", "Personal de secretaría", "Secretario/a"], ["secretario de dirección", "secretaria de dirección", "Secretaría de dirección", "Secretario/a de dirección"], ["administrativo", "administrativa", "Personal administrativo", "Administrativo/a"], ["auxiliar administrativo", "auxiliar administrativa", "Personal auxiliar de administración", "Auxiliar administrativo/a"], ["jefe de administración", "jefa de administración", "Responsable de administración", "Jefe/a de administración"], ["jefe de contabilidad", "jefa de contabilidad", "Responsable de contabilidad", "Jefe/a de contabilidad"], ["técnico contable", "técnica contable", "Personal técnico de contabilidad", "Técnico/a contable"], ["tesorero", "tesorera", "Responsable de tesorería", "Tesorero/a"], ["director financiero", "directora financiera", "Dirección financiera", "Director/a financiero/a"], ["director general", "directora general", "Dirección general", "Director/a general"], ["director de recursos humanos", "directora de recursos humanos", "Dirección de recursos humanos", "Director/a de RR. HH."], ["director de marketing", "directora de marketing", "Dirección de marketing", "Director/a de marketing"], ["director de operaciones", "directora de operaciones", "Dirección de operaciones", "Director/a de operaciones"], ["director de comunicación", "directora de comunicación", "Dirección de comunicación", "Director/a de comunicación"], ["director creativo", "directora creativa", "Dirección creativa", "Director/a creativo/a"], ["director de oficina", "directora de oficina", "Dirección de oficina", "Director/a de oficina"], ["jefe de compras", "jefa de compras", "Responsable de compras", "Jefe/a de compras"], ["jefe de proyecto", "jefa de proyecto", "Dirección de proyecto", "Jefe/a de proyecto"], ["jefe de equipo", "jefa de equipo", "Responsable de equipo", "Jefe/a de equipo"], ["jefe de personal", "jefa de personal", "Responsable de personal", "Jefe/a de personal"], ["coordinador", "coordinadora", "Responsable de coordinación", "Coordinador/a"], ["encargado", "encargada", "Persona encargada", "Encargado/a"], ["técnico de recursos humanos", "técnica de recursos humanos", "Personal técnico de recursos humanos", "Técnico/a de RR. HH."], ["técnico de selección", "técnica de selección", "Personal técnico de selección", "Técnico/a de selección"], ["técnico de nóminas", "técnica de nóminas", "Personal técnico de nóminas", "Técnico/a de nóminas"], ["técnico de prevención de riesgos laborales", "técnica de prevención de riesgos laborales", "Personal técnico de prevención de riesgos laborales", "Técnico/a de PRL"], ["empleado de banca", "empleada de banca", "Personal de banca", "Empleado/a de banca"], ["asesor fiscal", "asesora fiscal", "Profesional de asesoría fiscal", "Asesor/a fiscal"], ["asesor laboral", "asesora laboral", "Profesional de asesoría laboral", "Asesor/a laboral"], ["asesor financiero", "asesora financiera", "Profesional de asesoría financiera", "Asesor/a financiero/a"], ["gestor administrativo", "gestora administrativa", "Profesional de la gestión administrativa", "Gestor/a administrativo/a"], ["abogado", "abogada", "Profesional de la abogacía", "Abogado/a"], ["auditor", "auditora", "Profesional de auditoría", "Auditor/a"], ["consultor", "consultora", "Profesional de consultoría", "Consultor/a"], ["agente inmobiliario", "agente inmobiliaria", "Profesional de la intermediación inmobiliaria", "Agente inmobiliario/a"], ["becario", "becaria", "Persona en prácticas", "Becario/a"], ["programador", "programadora", "Profesional de la programación", "Programador/a"], ["desarrollador web", "desarrolladora web", "Profesional del desarrollo web", "Desarrollador/a web"], ["ingeniero de software", "ingeniera de software", "Profesional de ingeniería de software", "Ingeniero/a de software"], ["técnico informático", "técnica informática", "Personal técnico de informática", "Técnico/a informático/a"], ["técnico de soporte", "técnica de soporte", "Personal de soporte técnico", "Técnico/a de soporte"], ["administrador de sistemas", "administradora de sistemas", "Responsable de sistemas", "Administrador/a de sistemas"], ["jefe de producto", "jefa de producto", "Responsable de producto", "Jefe/a de producto"], ["diseñador gráfico", "diseñadora gráfica", "Profesional del diseño gráfico", "Diseñador/a gráfico/a"], ["diseñador de interiores", "diseñadora de interiores", "Profesional del interiorismo", "Diseñador/a de interiores"], ["redactor", "redactora", "Profesional de la redacción", "Redactor/a"], ["traductor", "traductora", "Profesional de la traducción", "Traductor/a"], ["fotógrafo", "fotógrafa", "Profesional de la fotografía", "Fotógrafo/a"], ["técnico de marketing", "técnica de marketing", "Personal técnico de marketing", "Técnico/a de marketing"], ["técnico de sonido", "técnica de sonido", "Personal técnico de sonido", "Técnico/a de sonido"], ["operador de cámara", "operadora de cámara", "Personal de operación de cámara", "Operador/a de cámara"], ["químico", "química", "Profesional de la química", "Químico/a"], ["biólogo", "bióloga", "Profesional de la biología", "Biólogo/a"], ["investigador", "investigadora", "Personal investigador", "Investigador/a"]], "epicene": ["Recepcionista", "Electricista", "Conserje", "Contable", "Gerente", "Agente comercial", "Analista de datos", "Fisioterapeuta", "Periodista", "Economista", "Delineante", "Esteticista", "Socorrista", "Telefonista", "Vigilante de seguridad", "Auxiliar de ayuda a domicilio", "Logopeda", "Dentista", "Community manager", "Chófer"], "prohib": ["¿Cuánto cobras en tu trabajo actual?", "¿Cuál es tu salario bruto anual actual?", "¿Cuánto cobrabas en tu último empleo?", "¿Cuánto cobras neto al mes?", "¿Nos puedes enviar tu última nómina?", "¿Cuántas pagas extra tienes y de qué importe?", "¿Qué pluses o complementos cobras ahora?", "¿Cuánto cobraste de variable o bonus el año pasado?", "¿Cuánto te subieron el sueldo en tu última revisión?", "¿Cómo ha evolucionado tu salario en los últimos años?", "¿Cuál es el sueldo más alto que has cobrado?", "¿Cuánto te pagaban por hora en tu anterior trabajo?", "¿Cobras horas extra? ¿Cuántas y a qué precio?", "¿Qué retribución en especie tienes (coche, seguro médico, vivienda...) y cuánto vale?", "¿Tienes participación en beneficios o acciones de tu empresa? ¿Por qué importe?", "¿Cuánto te pagaban en tus prácticas o en tu primer empleo?", "¿Ganabas más o menos que tus compañeros de puesto?", "¿Por qué cobrabas tan poco (o tanto) en tu empresa anterior?", "¿Aceptarías cobrar lo mismo que cobras ahora?", "Campo \"Salario actual\" en el formulario de candidatura (obligatorio u opcional)", "Campo \"Último salario percibido\" o \"Salarios anteriores\" en el formulario o en la plantilla de CV", "Pedir a la ETT o agencia de selección que te pase el salario actual de cada candidatura"], "rules": [["Vigencia", "Publicado en el BOE el 18/11/2026 y en vigor desde el día siguiente (19/11/2026). Convalidado por el Congreso el 26/11/2026 (BOE-A-2026-25022).", "Disposición final séptima RDL 39/2026"], ["Ofertas de empleo: salario", "Las ofertas de empleo deben incluir la retribución inicial del puesto, basada en criterios objetivos y neutros con respecto al género.", "Art. 5 g) Ley 3/2023 de Empleo (añadido por el art. tercero del RDL)"], ["Ofertas de empleo: convenio", "Las ofertas también deben indicar el convenio colectivo que resulte de aplicación.", "Art. 5 g) Ley 3/2023"], ["Historial retributivo", "Las empresas y los agentes públicos o privados de intermediación o colocación no pueden preguntar a las personas candidatas por su historial retributivo en sus relaciones laborales actuales o anteriores.", "Art. 5 g) Ley 3/2023"], ["Anuncios y títulos neutros", "Los anuncios de vacantes y las denominaciones de los puestos deben ser neutros con respecto al género.", "Art. 5 g) Ley 3/2023"], ["Formato accesible", "Los anuncios deben facilitarse en un formato accesible para las personas con discapacidad, atendiendo a sus necesidades específicas.", "Art. 5 g) Ley 3/2023"], ["Igualdad en la selección", "Empresas y agentes de selección, también si usan procedimientos automáticos o sistemas algorítmicos, deben garantizar la igualdad de trato y la no discriminación.", "Art. 5 g) Ley 3/2023"], ["Sector público", "La transparencia retributiva previa al empleo se aplica también al personal empleado público, según su normativa.", "Disp. adicional duodécima Ley 3/2023"], ["Registro retributivo: quién", "Todas las empresas deben tener un registro retributivo de toda su plantilla, incluido el personal directivo y los altos cargos.", "Art. 5.1 RD 902/2020 (redacción del RDL); art. 28.2 ET"], ["Registro retributivo: qué", "Media aritmética y mediana de lo realmente percibido, anual y por hora de trabajo, desglosadas por sexo, por cada concepto (salario base, cada complemento y cada percepción extrasalarial) en cada grupo profesional, categoría, nivel, puesto u otro sistema de clasificación.", "Art. 5.2 RD 902/2020"], ["Periodo de referencia", "Con carácter general, el año natural; se modifica si cambia de forma sustancial algún elemento del registro.", "Art. 5.4 RD 902/2020"], ["Consulta a la representación", "La representación legal de las personas trabajadoras debe ser consultada al menos 10 días antes de elaborar el registro, y con la misma antelación si se modifica.", "Art. 5.6 RD 902/2020"], ["Conservación", "El registro y los datos y documentos de soporte se conservan durante 4 años.", "Art. 5.7 RD 902/2020"], ["Acceso al registro", "Con representación legal, la plantilla accede a través de ella. Sin representación, la empresa facilita solo las diferencias porcentuales entre las retribuciones promediadas de hombres y mujeres, desglosadas.", "Art. 5.3 RD 902/2020; art. 28.2 ET"], ["Formato del registro", "El documento del registro puede tener el formato de los portales oficiales del Ministerio de Trabajo y Economía Social y del Ministerio de Igualdad, que actualizarán sus herramientas y guías.", "Art. 5.5 RD 902/2020; disp. adicional primera RDL"], ["Justificación de diferencias", "Empresas de 50 o más personas: si el promedio de un sexo supera al del otro en un 25 % o más, el registro debe incluir una justificación de que la diferencia no se debe al sexo. Con 100 o más personas, a partir del 5 %.", "Art. 28.3 ET (redacción del RDL)"], ["Brecha retributiva", "Diferencia entre las retribuciones medias de mujeres y hombres, en % de la media de los hombres, anual y por hora.", "Art. 2 bis.4 RD 902/2020"], ["Derecho de información", "Cada persona puede pedir por escrito su retribución y las medias por sexo de quien hace el mismo trabajo o uno de igual valor. Hay que informar a la plantilla de este derecho al menos una vez al año y responder en un máximo de 2 meses.", "Art. 10 RD 902/2020"], ["Criterios retributivos", "Las empresas deben poner a disposición de la plantilla y de su representación los criterios con los que fijan la retribución y los niveles (y la progresión, con 50 o más personas).", "Art. 3.4 RD 902/2020"], ["Informe de brecha (50 o más)", "Empresas de 50 o más personas informan de su brecha a la Comisión para el seguimiento de la transparencia retributiva: cada año con 250 o más; cada 3 años con 50 a 249. Primera vez antes del 08/06/2027 (150 o más) o antes del 08/06/2031 (50 a 149).", "Art. 11 y disp. transitoria segunda RD 902/2020"], ["Corrección", "Las diferencias no justificadas con criterios objetivos y neutros deben corregirse en un plazo razonable de 6 meses como máximo.", "Art. 11.6 RD 902/2020"], ["Revelar el propio salario", "Las personas trabajadoras pueden revelar su propia retribución; las cláusulas que lo impidan son nulas.", "Art. 28.4 ET"], ["Infracciones", "No cumplir las obligaciones de registro retributivo pasa a ser infracción grave. No facilitar a las personas candidatas la información exigida antes del contrato es grave, y pedir datos prohibidos o personales en procesos de colocación es muy grave. Importes de las sanciones: consúltalos en la LISOS vigente (no se indican aquí).", "Arts. 7.15, 15.1 y 16.1 c) LISOS (disp. final primera RDL)"]], "altSal": "Indica tú la retribución: \"La retribución inicial del puesto es de X € brutos/año (Y pagas), según el convenio Z.\"", "boe": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-24121", "kit": "https://conchamiguel.gumroad.com/l/piegle"};
+const $ = s => document.querySelector(s);
+document.querySelectorAll('nav button').forEach(b => b.onclick = () => {
+  document.querySelectorAll('nav button').forEach(x => {x.classList.remove('on'); x.setAttribute('aria-selected','false');});
+  document.querySelectorAll('section.tab').forEach(x => x.classList.remove('on'));
+  b.classList.add('on'); b.setAttribute('aria-selected','true'); $('#' + b.dataset.t).classList.add('on');
+});
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const norm = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const W = '(^|[^a-z0-9ñ])', WE = '(?=$|[^a-z0-9ñ])';
+
+function reviewAd(text) {
+  const t = norm(text), out = [];
+  // 1. salario
+  const money = /(\d{1,3}(?:[.\s]\d{3})+|\d{3,6})(?:[.,]\d{1,2})?\s*(?:€|eur\b|euros?\b|k\s*€|k\b)|(?:€|eur)\s*\d{3,}/.test(t);
+  const vague = ['a convenir','según valía','según experiencia','salario competitivo','sueldo competitivo','retribución competitiva',
+    'a negociar','negociable','salario atractivo','según convenio','según CV','remuneración acorde','acorde a la experiencia','acorde a tu experiencia']
+    .filter(v => t.includes(norm(v)));
+  if (money) out.push(['ok','Aparece una cifra de retribución','Comprueba que sea la retribución inicial del puesto (o su banda), en bruto, y que quede claro si es anual o mensual y cuántas pagas tiene.','art. 5 g) Ley 3/2023']);
+  else out.push(['ko','No se indica la retribución inicial del puesto','La ley exige incluir la retribución inicial (o su banda) basada en criterios objetivos y neutros. Usa el bloque de abajo para añadirla.','art. 5 g) Ley 3/2023']);
+  if (vague.length) out.push([money ? 'warn' : 'ko','Expresiones vagas sobre el salario: "' + vague.join('", "') + '"','Fórmulas como "a convenir" o "según valía" no informan de la retribución. Sustitúyelas por la cifra o la banda.','art. 5 g) Ley 3/2023']);
+  // 2. convenio
+  if (/convenio\s+(colectivo|de|del|provincial|estatal|sectorial)/.test(t) || /\bconvenio\b[^.\n]{6,}/.test(t)) out.push(['ok','Se menciona el convenio colectivo','Asegúrate de que sea el convenio que de verdad se aplica al puesto, con su nombre completo.','art. 5 g) Ley 3/2023']);
+  else out.push(['ko','No se indica el convenio colectivo aplicable','Añade el nombre del convenio que se aplica (por ejemplo, "Convenio colectivo de hostelería de [provincia]"). Si no hay convenio, dilo y consulta con tu asesor.','art. 5 g) Ley 3/2023']);
+  // 3. historial retributivo
+  const hist = ['salario actual','sueldo actual','salario anterior','sueldo anterior','retribución actual','remuneración actual','última nómina','tu nómina',
+    'cuánto cobras','cuánto cobrabas','cuánto ganas','cuánto ganabas','historial salarial','historial retributivo','salario bruto actual','bonus del año pasado',
+    'banda salarial actual','salario en tu empresa actual','tus ingresos actuales','salario que percibes'].filter(h => {
+      const hn = norm(h); let i = t.indexOf(hn);
+      while (i > -1) {   // cuenta solo si no va negado ("no te preguntaremos por tu salario actual")
+        const before = t.slice(Math.max(0, i - 60), i);
+        if (!/(\bno\b|\bnunca\b|\bsin\b|\bjamas\b)[^.!?\n]*$/.test(before)) return true;
+        i = t.indexOf(hn, i + hn.length);
+      }
+      return false;
+    });
+  if (hist.length) out.push(['ko','Pregunta por el historial retributivo: "' + hist.join('", "') + '"','Ya no se puede preguntar a las personas candidatas por su salario actual o anterior (tampoco en el formulario ni a través de la agencia o ETT). ' + D.altSal,'art. 5 g) Ley 3/2023']);
+  else out.push(['ok','No se ha detectado ninguna pregunta por el salario actual o anterior','Revisa también el formulario de candidatura y el guion de entrevista: ahí suele estar el campo "salario actual".','art. 5 g) Ley 3/2023']);
+  if (/(pretensiones|expectativas|aspiraciones) (salariales|economicas)/.test(t)) out.push(['warn','Pide "pretensiones" o "expectativas salariales"','La ley prohíbe preguntar por el historial, no por expectativas, pero si ya publicas la retribución del puesto esta pregunta sobra y puede llevar a hablar del sueldo anterior. Valóralo con tu asesor.','art. 5 g) Ley 3/2023']);
+  // 4. títulos con género
+  const found = [], seen = new Set();
+  const sorted = D.titles.slice().sort((a,b) => b[0].length - a[0].length);
+  let rest = t;
+  for (const [m, f, n, d] of sorted) {
+    for (const form of [m, f]) {
+      const nf = norm(form);
+      const re = new RegExp(W + reEsc(nf) + WE, 'g');
+      if (re.test(rest)) {
+        const dbl = new RegExp(W + reEsc(norm(m)) + '\\s*(\\/\\s*a|\\(a\\)|\\/\\s*' + reEsc(norm(f)) + '|\\s+o\\s+' + reEsc(norm(f)) + ')', 'g').test(rest);
+        if (!seen.has(n)) { found.push([form, n, d, dbl]); seen.add(n); }
+        rest = rest.replace(re, '$1 ');
+      }
+    }
+  }
+  const strict = found.filter(x => !x[3]);
+  if (strict.length) out.push(['warn','Títulos de puesto con género: ' + strict.map(x => '"' + x[0] + '"').join(', '),
+    'Los anuncios y las denominaciones de los puestos deben ser neutros con respecto al género. Alternativas: ' + strict.map(x => '"' + x[0] + '" → "' + x[1] + '"').join(' · ') + '.','art. 5 g) Ley 3/2023']);
+  const dbls = found.filter(x => x[3]);
+  if (dbls.length) out.push(['warn','Títulos con forma doble (' + dbls.map(x => x[2]).join(', ') + ')','La forma doble (camarero/a) es una práctica habitual de lenguaje inclusivo; la norma pide títulos neutros. Si quieres ir sobre seguro, usa: ' + dbls.map(x => '"' + x[1] + '"').join(', ') + '.','art. 5 g) Ley 3/2023']);
+  if (!found.length) out.push(['ok','No se han detectado títulos de puesto con género de nuestra lista','La lista tiene ' + D.titles.length + ' títulos habituales; revisa igualmente el texto.','art. 5 g) Ley 3/2023']);
+  const disc = ['buena presencia','se busca chica','se busca chico','se busca señorita','varón','mujer joven','hombre joven','chicas para','chicos para','sin cargas familiares','edad máxima']
+    .filter(x => new RegExp(W + reEsc(norm(x)) + WE).test(t));
+  if (disc.length) out.push(['ko','Expresiones que pueden ser discriminatorias: "' + disc.join('", "') + '"','Empresas y agentes de selección deben garantizar la igualdad de trato y la no discriminación. Quita estos requisitos o revísalos con tu asesor.','art. 5 g) Ley 3/2023']);
+  // 5. accesibilidad
+  out.push(['warn','Formato accesible (no se puede comprobar en el texto)','El anuncio debe ofrecerse en un formato accesible para personas con discapacidad. Añade, por ejemplo: "Si necesitas este anuncio en otro formato o alguna adaptación para participar, escríbenos a [contacto]".','art. 5 g) Ley 3/2023']);
+  return out;
+}
+
+function render(out) {
+  const n = k => out.filter(x => x[0] === k).length;
+  let h = '<div class="score"><span class="pill r">' + n('ko') + ' por corregir</span><span class="pill a">' + n('warn') + ' para revisar</span><span class="pill g">' + n('ok') + ' correctos</span></div>';
+  const order = {ko:0, warn:1, ok:2};
+  for (const [k, ti, tx, art] of out.slice().sort((a,b) => order[a[0]] - order[b[0]]))
+    h += '<div class="item ' + k + '"><b>' + esc(ti) + '</b>' + esc(tx) + '<small>' + esc(art) + '</small></div>';
+  $('#res').innerHTML = h;
+}
+
+const EX = 'Se busca camarero con experiencia para restaurante en el centro. Imprescindible buena presencia. Salario a convenir según valía.\nFunciones: atención en sala y barra, apoyo al cocinero.\nEnvía tu CV indicando tu salario actual y disponibilidad.';
+$('#ex').onclick = () => { $('#ad').value = EX; $('#go').click(); };
+$('#go').onclick = () => {
+  const v = $('#ad').value.trim();
+  if (!v) { $('#res').innerHTML = '<div class="item warn"><b>Pega primero el texto de la oferta.</b></div>'; return; }
+  render(reviewAd(v)); $('#fixcard').hidden = false; block();
+};
+
+const fmt = v => v.toLocaleString('es-ES', {minimumFractionDigits: 0, maximumFractionDigits: 2});
+function num(s) {
+  s = String(s || '').replace(/[€\s]/g, '').replace(/eur(os)?/i, '');
+  if (!s) return NaN;
+  const c = s.lastIndexOf(','), p = s.lastIndexOf('.');
+  if (c > -1 && p > -1) s = c > p ? s.replace(/\./g, '').replace(',', '.') : s.replace(/,/g, '');
+  else if (c > -1) s = s.replace(',', '.');
+  else if (p > -1 && /^\d{1,3}(\.\d{3})+$/.test(s)) s = s.replace(/\./g, '');
+  return parseFloat(s);
+}
+function block() {
+  const a = num($('#sMin').value), b = num($('#sMax').value), pg = parseInt($('#pag').value, 10), cv = $('#conv').value.trim();
+  let sal = isNaN(a) ? '[X] € brutos al año' : (!isNaN(b) && b > a ? 'entre ' + fmt(a) + ' y ' + fmt(b) + ' € brutos al año' : fmt(a) + ' € brutos al año');
+  if (!isNaN(pg)) sal += ', en ' + pg + ' pagas';
+  $('#block').textContent = 'Retribución inicial del puesto: ' + sal + '.\nConvenio colectivo aplicable: ' + (cv || '[nombre del convenio]') +
+    '.\nEn este proceso no te preguntaremos por tu salario actual ni por los anteriores.\nSi necesitas esta oferta en otro formato o alguna adaptación para participar, escríbenos a [contacto].';
+}
+['#sMin','#sMax','#pag','#conv'].forEach(s => $(s).addEventListener('input', block));
+$('#copy').onclick = async () => { try { await navigator.clipboard.writeText($('#block').textContent); $('#copied').textContent = 'Copiado'; } catch (e) { $('#copied').textContent = 'Selecciónalo y cópialo a mano'; } };
+
+// --- calculadora
+const mean = a => a.reduce((x, y) => x + y, 0) / a.length;
+const median = a => { const s = a.slice().sort((x, y) => x - y), m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
+let lastCSV = '';
+function parseRows(txt) {
+  const rows = [], bad = [];
+  txt.split(/\r?\n/).forEach((line, i) => {
+    if (!line.trim()) return;
+    const c = line.includes('\t') ? line.split('\t') : line.includes(';') ? line.split(';') : line.split(',');
+    const sx = norm((c[0] || '').trim());
+    const sex = /^(h|hombre|v|varon|masculino)$/.test(sx) ? 'H' : /^(m|mujer|f|femenino)$/.test(sx) ? 'M' : null;
+    const pay = num(c[2]), hrs = num(c[3]);
+    if (!sex || isNaN(pay)) { if (i > 0 || sex) bad.push(i + 1); return; }
+    rows.push({sex, grp: (c[1] || 'Sin grupo').trim() || 'Sin grupo', pay, hrs: isNaN(hrs) || hrs <= 0 ? null : hrs});
+  });
+  return {rows, bad};
+}
+function gap(h, m) { return h > 0 ? (h - m) / h : NaN; }
+function stats(list) {
+  const H = list.filter(r => r.sex === 'H'), M = list.filter(r => r.sex === 'M');
+  const ph = l => l.filter(r => r.hrs).map(r => r.pay / r.hrs);
+  const o = {nH: H.length, nM: M.length,
+    mH: H.length ? mean(H.map(r => r.pay)) : NaN, mM: M.length ? mean(M.map(r => r.pay)) : NaN,
+    dH: H.length ? median(H.map(r => r.pay)) : NaN, dM: M.length ? median(M.map(r => r.pay)) : NaN};
+  const hH = ph(H), hM = ph(M);
+  o.hH = hH.length ? mean(hH) : NaN; o.hM = hM.length ? mean(hM) : NaN;
+  o.g = gap(o.mH, o.mM); o.gd = gap(o.dH, o.dM); o.gh = gap(o.hH, o.hM);
+  return o;
+}
+const e2 = v => isNaN(v) ? '—' : v.toLocaleString('es-ES', {minimumFractionDigits: 2, maximumFractionDigits: 2}) + ' €';
+const pc = v => isNaN(v) ? '—' : (v * 100).toLocaleString('es-ES', {minimumFractionDigits: 1, maximumFractionDigits: 1}) + ' %';
+function calc() {
+  const {rows, bad} = parseRows($('#tab').value);
+  if (!rows.length) { $('#res2').innerHTML = '<div class="item warn"><b>No he encontrado filas válidas.</b>Cada fila debe tener: Sexo (H o M), Grupo, Retribución anual y, si quieres, Horas anuales.</div>'; return; }
+  const groups = [...new Set(rows.map(r => r.grp))];
+  const N = parseInt($('#plant').value, 10) || rows.length;
+  const thr = N >= 100 ? 0.05 : N >= 50 ? 0.25 : null;
+  const lines = [['Grupo','Hombres','Mujeres','Media H','Media M','Brecha media','Mediana H','Mediana M','Brecha mediana','€/hora H','€/hora M','Brecha por hora']];
+  let h = '<table><thead><tr><th>Grupo</th><th>H</th><th>M</th><th>Media H</th><th>Media M</th><th>Brecha</th><th>Mediana H</th><th>Mediana M</th><th>Brecha mediana</th><th>Brecha por hora</th></tr></thead><tbody>';
+  const flagged = [];
+  for (const g of groups.concat(['TOTAL EMPRESA'])) {
+    const s = stats(g === 'TOTAL EMPRESA' ? rows : rows.filter(r => r.grp === g));
+    const big = thr !== null && !isNaN(s.g) && Math.abs(s.g) >= thr;
+    if (big) flagged.push(g);
+    h += '<tr' + (g === 'TOTAL EMPRESA' ? ' style="font-weight:700"' : '') + '><td class="k">' + esc(g) + '</td><td>' + s.nH + '</td><td>' + s.nM + '</td><td>' + e2(s.mH) + '</td><td>' + e2(s.mM) +
+      '</td><td' + (big ? ' class="flag" style="color:var(--red)"' : '') + '>' + pc(s.g) + '</td><td>' + e2(s.dH) + '</td><td>' + e2(s.dM) + '</td><td>' + pc(s.gd) + '</td><td>' + pc(s.gh) + '</td></tr>';
+    lines.push([g, s.nH, s.nM, s.mH, s.mM, s.g, s.dH, s.dM, s.gd, s.hH, s.hM, s.gh].map(v => typeof v === 'number' ? (isNaN(v) ? '' : String(Math.round(v * 10000) / 10000).replace('.', ',')) : v));
+  }
+  h += '</tbody></table>';
+  let msg;
+  if (thr === null) msg = '<div class="item ok"><b>Plantilla de menos de 50 personas (' + N + ')</b>El aviso de justificación del art. 28.3 ET se aplica a partir de 50 personas. El registro retributivo es obligatorio para todas las empresas.<small>Art. 28.3 ET; art. 5 RD 902/2020</small></div>';
+  else if (flagged.length) msg = '<div class="item ko"><b>Diferencia del ' + (thr * 100) + ' % o más en: ' + esc(flagged.join(', ')) + '</b>Con ' + N + ' personas, si el promedio de un sexo supera al del otro en un ' + (thr * 100) + ' % o más, el registro debe incluir una justificación de que la diferencia no se debe al sexo. Revísalo con tu asesor.<small>Art. 28.3 ET (redacción del RDL 39/2026). Cálculo orientativo sobre la retribución total.</small></div>';
+  else msg = '<div class="item ok"><b>Ningún grupo llega al ' + (thr * 100) + ' % de diferencia en la retribución total</b>Con ' + N + ' personas el umbral orientativo es el ' + (thr * 100) + ' %. El registro oficial lo mide además por cada concepto retributivo.<small>Art. 28.3 ET</small></div>';
+  if (N >= 50) msg += '<div class="item warn"><b>Informe de brecha</b>Las empresas de 50 o más personas informan de su brecha: cada año con 250 o más, cada 3 años con 50 a 249. Primera vez antes del 08/06/2027 (150 o más) o antes del 08/06/2031 (50 a 149).<small>Art. 11 y disp. transitoria segunda RD 902/2020</small></div>';
+  if (bad.length) msg += '<div class="item warn"><b>Filas ignoradas: ' + bad.slice(0, 15).join(', ') + (bad.length > 15 ? '…' : '') + '</b>No tenían sexo (H/M) o importe válido.</div>';
+  $('#res2').innerHTML = msg + h;
+  lastCSV = '﻿' + lines.map(r => r.map(v => '"' + String(v).replace(/"/g, '""') + '"').join(';')).join('\r\n');
+  $('#csv').hidden = false;
+}
+$('#calc').onclick = calc;
+$('#ex2').onclick = () => {
+  $('#tab').value = ['Sexo\tGrupo\tRetribución anual\tHoras anuales','M\tAdministración\t21500\t1760','H\tAdministración\t23800\t1760','M\tAdministración\t22100\t1760',
+    'H\tAlmacén\t20400\t1760','H\tAlmacén\t21900\t1760','M\tAlmacén\t19800\t1760','M\tAlmacén\t16200\t1320','H\tDirección\t52000\t1760','M\tDirección\t47500\t1760'].join('\n');
+  $('#plant').value = '62'; calc();
+};
+$('#csv').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([lastCSV], {type: 'text/csv;charset=utf-8'})); a.download = 'brecha_salarial_resultados.csv'; a.click(); };
+
+$('#rules').innerHTML = D.rules.map(r => '<details><summary>' + esc(r[0]) + '</summary><p>' + esc(r[1]) + '</p><p class="muted" style="font-size:14px">' + esc(r[2]) + '</p></details>').join('');
+</script>
+</body>
+</html>
